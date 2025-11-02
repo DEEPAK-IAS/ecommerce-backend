@@ -1,7 +1,0 @@
-mongodb-password = Surya-jss@1234
-
-http://127.0.0.1:8000/api/users/68c55e256609b2e350cf2fff
-
-http://127.0.0.1:8000/api/category/68c915016b38f1dd99b69b0e
-
-<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
